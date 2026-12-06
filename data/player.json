@@ -1,0 +1,885 @@
+{
+  "fetchedAt": "2026-12-06T18:08:31.503Z",
+  "tag": "#2JL9GGC9U",
+  "name": "Redskull",
+  "nameColor": "0xffcb5aff",
+  "icon": 28001239,
+  "trophies": 71868,
+  "highestTrophies": 71869,
+  "expLevel": 147,
+  "club": "KACHOW",
+  "brawlers": [
+    {
+      "id": 16000002,
+      "name": "BULL",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1542,
+      "highestTrophies": 1542
+    },
+    {
+      "id": 16000012,
+      "name": "CROW",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1168,
+      "highestTrophies": 1169
+    },
+    {
+      "id": 16000007,
+      "name": "JESSIE",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1106,
+      "highestTrophies": 1112
+    },
+    {
+      "id": 16000043,
+      "name": "EDGAR",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1052,
+      "highestTrophies": 1052
+    },
+    {
+      "id": 16000052,
+      "name": "MEG",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1036,
+      "highestTrophies": 1036
+    },
+    {
+      "id": 16000015,
+      "name": "PIPER",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1024,
+      "highestTrophies": 1024
+    },
+    {
+      "id": 16000054,
+      "name": "FANG",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1024,
+      "highestTrophies": 1024
+    },
+    {
+      "id": 16000035,
+      "name": "GALE",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1023,
+      "highestTrophies": 1028
+    },
+    {
+      "id": 16000049,
+      "name": "BUZZ",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1023,
+      "highestTrophies": 1023
+    },
+    {
+      "id": 16000019,
+      "name": "PENNY",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1021,
+      "highestTrophies": 1021
+    },
+    {
+      "id": 16000020,
+      "name": "FRANK",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1021,
+      "highestTrophies": 1021
+    },
+    {
+      "id": 16000023,
+      "name": "LEON",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1020,
+      "highestTrophies": 1020
+    },
+    {
+      "id": 16000005,
+      "name": "SPIKE",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1019,
+      "highestTrophies": 1024
+    },
+    {
+      "id": 16000021,
+      "name": "GENE",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1015,
+      "highestTrophies": 1015
+    },
+    {
+      "id": 16000070,
+      "name": "CORDELIUS",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1015,
+      "highestTrophies": 1018
+    },
+    {
+      "id": 16000086,
+      "name": "SHADE",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1014,
+      "highestTrophies": 1014
+    },
+    {
+      "id": 16000107,
+      "name": "NORI",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1014,
+      "highestTrophies": 1014
+    },
+    {
+      "id": 16000001,
+      "name": "COLT",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1013,
+      "highestTrophies": 1018
+    },
+    {
+      "id": 16000041,
+      "name": "LOU",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1013,
+      "highestTrophies": 1013
+    },
+    {
+      "id": 16000057,
+      "name": "JANET",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1013,
+      "highestTrophies": 1013
+    },
+    {
+      "id": 16000105,
+      "name": "STARR NOVA",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1013,
+      "highestTrophies": 1013
+    },
+    {
+      "id": 16000024,
+      "name": "ROSA",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1012,
+      "highestTrophies": 1012
+    },
+    {
+      "id": 16000000,
+      "name": "SHELLY",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1010,
+      "highestTrophies": 1010
+    },
+    {
+      "id": 16000009,
+      "name": "DYNAMIKE",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1010,
+      "highestTrophies": 1010
+    },
+    {
+      "id": 16000010,
+      "name": "EL PRIMO",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1010,
+      "highestTrophies": 1010
+    },
+    {
+      "id": 16000063,
+      "name": "CHESTER",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1010,
+      "highestTrophies": 1010
+    },
+    {
+      "id": 16000030,
+      "name": "EMZ",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1009,
+      "highestTrophies": 1009
+    },
+    {
+      "id": 16000027,
+      "name": "8-BIT",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1008,
+      "highestTrophies": 1008
+    },
+    {
+      "id": 16000045,
+      "name": "STU",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1008,
+      "highestTrophies": 1008
+    },
+    {
+      "id": 16000059,
+      "name": "OTIS",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1008,
+      "highestTrophies": 1008
+    },
+    {
+      "id": 16000061,
+      "name": "GUS",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1008,
+      "highestTrophies": 1008
+    },
+    {
+      "id": 16000018,
+      "name": "DARRYL",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1007,
+      "highestTrophies": 1007
+    },
+    {
+      "id": 16000034,
+      "name": "JACKY",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1007,
+      "highestTrophies": 1007
+    },
+    {
+      "id": 16000040,
+      "name": "AMBER",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1007,
+      "highestTrophies": 1007
+    },
+    {
+      "id": 16000076,
+      "name": "KIT",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1007,
+      "highestTrophies": 1007
+    },
+    {
+      "id": 16000029,
+      "name": "BEA",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1006,
+      "highestTrophies": 1006
+    },
+    {
+      "id": 16000004,
+      "name": "RICO",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1005,
+      "highestTrophies": 1005
+    },
+    {
+      "id": 16000025,
+      "name": "CARL",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1005,
+      "highestTrophies": 1005
+    },
+    {
+      "id": 16000078,
+      "name": "MELODIE",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1005,
+      "highestTrophies": 1008
+    },
+    {
+      "id": 16000100,
+      "name": "GIGI",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1005,
+      "highestTrophies": 1005
+    },
+    {
+      "id": 16000013,
+      "name": "POCO",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1004,
+      "highestTrophies": 1004
+    },
+    {
+      "id": 16000072,
+      "name": "PEARL",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1004,
+      "highestTrophies": 1004
+    },
+    {
+      "id": 16000016,
+      "name": "PAM",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1003,
+      "highestTrophies": 1003
+    },
+    {
+      "id": 16000039,
+      "name": "COLETTE",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1003,
+      "highestTrophies": 1003
+    },
+    {
+      "id": 16000051,
+      "name": "ASH",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1003,
+      "highestTrophies": 1003
+    },
+    {
+      "id": 16000068,
+      "name": "MAISIE",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1003,
+      "highestTrophies": 1003
+    },
+    {
+      "id": 16000071,
+      "name": "DOUG",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1003,
+      "highestTrophies": 1003
+    },
+    {
+      "id": 16000080,
+      "name": "DRACO",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1002,
+      "highestTrophies": 1007
+    },
+    {
+      "id": 16000085,
+      "name": "KENJI",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1002,
+      "highestTrophies": 1002
+    },
+    {
+      "id": 16000008,
+      "name": "NITA",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1001,
+      "highestTrophies": 1001
+    },
+    {
+      "id": 16000014,
+      "name": "BO",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1001,
+      "highestTrophies": 1001
+    },
+    {
+      "id": 16000026,
+      "name": "BIBI",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1001,
+      "highestTrophies": 1001
+    },
+    {
+      "id": 16000031,
+      "name": "MR. P",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1001,
+      "highestTrophies": 1001
+    },
+    {
+      "id": 16000003,
+      "name": "BROCK",
+      "power": 11,
+      "rank": 5,
+      "trophies": 1000,
+      "highestTrophies": 1000
+    },
+    {
+      "id": 16000011,
+      "name": "MORTIS",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1000,
+      "highestTrophies": 1000
+    },
+    {
+      "id": 16000032,
+      "name": "MAX",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1000,
+      "highestTrophies": 1000
+    },
+    {
+      "id": 16000038,
+      "name": "SURGE",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1000,
+      "highestTrophies": 1001
+    },
+    {
+      "id": 16000050,
+      "name": "GRIFF",
+      "power": 10,
+      "rank": 5,
+      "trophies": 1000,
+      "highestTrophies": 1000
+    },
+    {
+      "id": 16000081,
+      "name": "LILY",
+      "power": 9,
+      "rank": 5,
+      "trophies": 1000,
+      "highestTrophies": 1000
+    },
+    {
+      "id": 16000102,
+      "name": "SIRIUS",
+      "power": 9,
+      "rank": 4,
+      "trophies": 872,
+      "highestTrophies": 876
+    },
+    {
+      "id": 16000006,
+      "name": "BARLEY",
+      "power": 9,
+      "rank": 3,
+      "trophies": 676,
+      "highestTrophies": 678
+    },
+    {
+      "id": 16000036,
+      "name": "NANI",
+      "power": 9,
+      "rank": 3,
+      "trophies": 563,
+      "highestTrophies": 563
+    },
+    {
+      "id": 16000017,
+      "name": "TARA",
+      "power": 9,
+      "rank": 3,
+      "trophies": 551,
+      "highestTrophies": 551
+    },
+    {
+      "id": 16000064,
+      "name": "GRAY",
+      "power": 10,
+      "rank": 3,
+      "trophies": 529,
+      "highestTrophies": 529
+    },
+    {
+      "id": 16000075,
+      "name": "MICO",
+      "power": 9,
+      "rank": 3,
+      "trophies": 523,
+      "highestTrophies": 526
+    },
+    {
+      "id": 16000108,
+      "name": "WENDY",
+      "power": 9,
+      "rank": 2,
+      "trophies": 493,
+      "highestTrophies": 495
+    },
+    {
+      "id": 16000028,
+      "name": "SANDY",
+      "power": 7,
+      "rank": 2,
+      "trophies": 441,
+      "highestTrophies": 458
+    },
+    {
+      "id": 16000022,
+      "name": "TICK",
+      "power": 8,
+      "rank": 2,
+      "trophies": 363,
+      "highestTrophies": 363
+    },
+    {
+      "id": 16000095,
+      "name": "ALLI",
+      "power": 9,
+      "rank": 2,
+      "trophies": 339,
+      "highestTrophies": 339
+    },
+    {
+      "id": 16000077,
+      "name": "LARRY & LAWRIE",
+      "power": 7,
+      "rank": 2,
+      "trophies": 334,
+      "highestTrophies": 335
+    },
+    {
+      "id": 16000094,
+      "name": "KAZE",
+      "power": 9,
+      "rank": 2,
+      "trophies": 333,
+      "highestTrophies": 334
+    },
+    {
+      "id": 16000060,
+      "name": "SAM",
+      "power": 7,
+      "rank": 2,
+      "trophies": 311,
+      "highestTrophies": 311
+    },
+    {
+      "id": 16000044,
+      "name": "RUFFS",
+      "power": 9,
+      "rank": 2,
+      "trophies": 301,
+      "highestTrophies": 301
+    },
+    {
+      "id": 16000047,
+      "name": "SQUEAK",
+      "power": 8,
+      "rank": 2,
+      "trophies": 286,
+      "highestTrophies": 286
+    },
+    {
+      "id": 16000058,
+      "name": "BONNIE",
+      "power": 7,
+      "rank": 2,
+      "trophies": 283,
+      "highestTrophies": 283
+    },
+    {
+      "id": 16000096,
+      "name": "TRUNK",
+      "power": 9,
+      "rank": 2,
+      "trophies": 279,
+      "highestTrophies": 279
+    },
+    {
+      "id": 16000046,
+      "name": "BELLE",
+      "power": 9,
+      "rank": 2,
+      "trophies": 277,
+      "highestTrophies": 281
+    },
+    {
+      "id": 16000069,
+      "name": "HANK",
+      "power": 9,
+      "rank": 2,
+      "trophies": 277,
+      "highestTrophies": 277
+    },
+    {
+      "id": 16000101,
+      "name": "GLOWY",
+      "power": 9,
+      "rank": 2,
+      "trophies": 269,
+      "highestTrophies": 269
+    },
+    {
+      "id": 16000053,
+      "name": "LOLA",
+      "power": 7,
+      "rank": 2,
+      "trophies": 263,
+      "highestTrophies": 263
+    },
+    {
+      "id": 16000089,
+      "name": "MEEPLE",
+      "power": 7,
+      "rank": 2,
+      "trophies": 261,
+      "highestTrophies": 261
+    },
+    {
+      "id": 16000079,
+      "name": "ANGELO",
+      "power": 7,
+      "rank": 2,
+      "trophies": 259,
+      "highestTrophies": 259
+    },
+    {
+      "id": 16000065,
+      "name": "MANDY",
+      "power": 7,
+      "rank": 2,
+      "trophies": 257,
+      "highestTrophies": 257
+    },
+    {
+      "id": 16000082,
+      "name": "BERRY",
+      "power": 8,
+      "rank": 2,
+      "trophies": 254,
+      "highestTrophies": 254
+    },
+    {
+      "id": 16000056,
+      "name": "EVE",
+      "power": 7,
+      "rank": 2,
+      "trophies": 252,
+      "highestTrophies": 252
+    },
+    {
+      "id": 16000099,
+      "name": "PIERCE",
+      "power": 8,
+      "rank": 2,
+      "trophies": 252,
+      "highestTrophies": 252
+    },
+    {
+      "id": 16000048,
+      "name": "GROM",
+      "power": 9,
+      "rank": 1,
+      "trophies": 243,
+      "highestTrophies": 244
+    },
+    {
+      "id": 16000073,
+      "name": "CHUCK",
+      "power": 8,
+      "rank": 1,
+      "trophies": 230,
+      "highestTrophies": 231
+    },
+    {
+      "id": 16000091,
+      "name": "LUMI",
+      "power": 9,
+      "rank": 1,
+      "trophies": 222,
+      "highestTrophies": 223
+    },
+    {
+      "id": 16000093,
+      "name": "JAE-YONG",
+      "power": 7,
+      "rank": 1,
+      "trophies": 218,
+      "highestTrophies": 219
+    },
+    {
+      "id": 16000037,
+      "name": "SPROUT",
+      "power": 7,
+      "rank": 1,
+      "trophies": 199,
+      "highestTrophies": 199
+    },
+    {
+      "id": 16000109,
+      "name": "COSMO",
+      "power": 9,
+      "rank": 1,
+      "trophies": 160,
+      "highestTrophies": 160
+    },
+    {
+      "id": 16000106,
+      "name": "BOLT",
+      "power": 7,
+      "rank": 1,
+      "trophies": 131,
+      "highestTrophies": 131
+    },
+    {
+      "id": 16000042,
+      "name": "BYRON",
+      "power": 5,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000062,
+      "name": "BUSTER",
+      "power": 8,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000066,
+      "name": "R-T",
+      "power": 1,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000067,
+      "name": "WILLOW",
+      "power": 5,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000074,
+      "name": "CHARLIE",
+      "power": 1,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000083,
+      "name": "CLANCY",
+      "power": 5,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000084,
+      "name": "MOE",
+      "power": 5,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000087,
+      "name": "JUJU",
+      "power": 1,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000090,
+      "name": "OLLIE",
+      "power": 1,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000092,
+      "name": "FINX",
+      "power": 3,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000097,
+      "name": "MINA",
+      "power": 1,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000098,
+      "name": "ZIGGY",
+      "power": 1,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000103,
+      "name": "NAJIA",
+      "power": 4,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000104,
+      "name": "DAMIAN",
+      "power": 1,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000110,
+      "name": "VINCE",
+      "power": 2,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000111,
+      "name": "THUNDER FROGS",
+      "power": 2,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    }
+  ]
+}
