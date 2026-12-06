@@ -1,0 +1,73 @@
+name: Kupaları güncelle ve siteyi yayınla
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # Her 3 saatte bir (UTC)
+  workflow_dispatch:          # Elle çalıştırma düğmesi
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: kupa-takip
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Brawl Stars API'den veri çek
+        id: fetch
+        continue-on-error: true
+        env:
+          BS_API_KEY: ${{ secrets.BS_API_KEY }}
+        run: node scripts/fetch.mjs
+
+      - name: Veriyi depoya kaydet
+        if: steps.fetch.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+          else
+            git commit -m "Kupa verisi güncellendi: $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Site klasörünü hazırla
+        run: |
+          mkdir -p _site/data
+          cp -r site/. _site/
+          cp -r data/. _site/data/ 2>/dev/null || true
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: GitHub Pages'e yayınla
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Veri çekme başarısız olduysa uyar
+        if: steps.fetch.outcome != 'success'
+        run: |
+          echo "::error::Veri çekilemedi. BS_API_KEY secret'ını ve API anahtarındaki IP (45.79.218.79) ayarını kontrol edin."
+          exit 1

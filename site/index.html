@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kupa Takip · Brawl Stars</title>
+  <meta name="theme-color" content="#0a0b0f">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow"></div>
+  <header class="hero">
+    <div class="eyebrow">Brawl Stars · Kupa Takip</div>
+    <h1 id="playerName">Yükleniyor…</h1>
+    <div class="sub" id="playerMeta"></div>
+  </header>
+
+  <main>
+    <section class="stats" id="stats"></section>
+
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="Brawler ara…" autocomplete="off">
+      <select id="sort" aria-label="Sıralama">
+        <option value="trophies">Kupa (çoktan aza)</option>
+        <option value="remaining">1000'e en yakın</option>
+        <option value="rate">Günlük hız</option>
+        <option value="name">İsim (A–Z)</option>
+      </select>
+      <label class="toggle"><input type="checkbox" id="under"> Sadece 1000 altı</label>
+    </section>
+
+    <section class="grid" id="grid"></section>
+    <p class="empty" id="empty" hidden></p>
+  </main>
+
+  <footer>
+    <span id="updated"></span>
+    <span>Veriler resmi Brawl Stars API'sinden, birkaç saatte bir otomatik çekilir.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
