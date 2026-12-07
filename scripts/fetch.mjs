@@ -131,12 +131,16 @@ if (!archive || !Array.isArray(archive.snapshots) || !Array.isArray(archive.batt
   archive = { snapshots: [], battles: [], ...(archive || {}) };
 }
 
-archive.snapshots.push({
+// Kupa kaydı: kupa değiştiyse ya da son kayıttan 3 saat geçtiyse eklenir (saatlik çalışmada dosya şişmesin).
+const aSnap = {
   t: now,
   total: p.trophies,
   highest: p.highestTrophies,
   brawlers: Object.fromEntries(brawlers.map((b) => [b.name, b.trophies])),
-});
+};
+const aLast = archive.snapshots[archive.snapshots.length - 1];
+const aSame = aLast && aLast.total === aSnap.total && JSON.stringify(aLast.brawlers) === JSON.stringify(aSnap.brawlers);
+if (!aSame || (Date.parse(now) - Date.parse(aLast.t)) / 36e5 >= 3) archive.snapshots.push(aSnap);
 
 const known = new Set(archive.battles.map((b) => b.battleTime));
 let added = 0;

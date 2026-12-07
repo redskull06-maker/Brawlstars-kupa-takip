@@ -2,7 +2,7 @@ name: Kupaları güncelle ve siteyi yayınla
 
 on:
   schedule:
-    - cron: "17 */3 * * *"   # Her 3 saatte bir (UTC)
+    - cron: "17 * * * *"     # Her saat başı (17. dakikada, UTC)
   workflow_dispatch:          # Elle çalıştırma düğmesi
   push:
     branches: [main]
