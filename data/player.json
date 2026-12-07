@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-07T13:29:19.900Z",
+  "fetchedAt": "2026-12-07T15:15:50.730Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 71927,
-  "highestTrophies": 71927,
+  "trophies": 71943,
+  "highestTrophies": 71947,
   "expLevel": 147,
   "club": "KACHOW",
   "brawlers": [
@@ -486,8 +486,8 @@
       "name": "SIRIUS",
       "power": 9,
       "rank": 4,
-      "trophies": 883,
-      "highestTrophies": 883
+      "trophies": 894,
+      "highestTrophies": 898
     },
     {
       "id": 16000006,
@@ -562,20 +562,20 @@
       "highestTrophies": 339
     },
     {
+      "id": 16000094,
+      "name": "KAZE",
+      "power": 9,
+      "rank": 2,
+      "trophies": 338,
+      "highestTrophies": 338
+    },
+    {
       "id": 16000077,
       "name": "LARRY & LAWRIE",
       "power": 7,
       "rank": 2,
       "trophies": 334,
       "highestTrophies": 335
-    },
-    {
-      "id": 16000094,
-      "name": "KAZE",
-      "power": 9,
-      "rank": 2,
-      "trophies": 333,
-      "highestTrophies": 334
     },
     {
       "id": 16000060,
