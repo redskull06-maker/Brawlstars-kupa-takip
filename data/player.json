@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-09T17:39:48.513Z",
+  "fetchedAt": "2026-12-09T19:10:53.793Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 71937,
-  "highestTrophies": 71947,
+  "trophies": 71956,
+  "highestTrophies": 71956,
   "expLevel": 147,
   "club": "KACHOW",
   "brawlers": [
@@ -498,20 +498,20 @@
       "highestTrophies": 678
     },
     {
+      "id": 16000017,
+      "name": "TARA",
+      "power": 9,
+      "rank": 3,
+      "trophies": 569,
+      "highestTrophies": 569
+    },
+    {
       "id": 16000036,
       "name": "NANI",
       "power": 9,
       "rank": 3,
       "trophies": 563,
       "highestTrophies": 563
-    },
-    {
-      "id": 16000017,
-      "name": "TARA",
-      "power": 9,
-      "rank": 3,
-      "trophies": 550,
-      "highestTrophies": 551
     },
     {
       "id": 16000064,
