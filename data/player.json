@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-11T11:41:58.518Z",
+  "fetchedAt": "2026-12-11T13:47:29.700Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 71959,
-  "highestTrophies": 71959,
+  "trophies": 71968,
+  "highestTrophies": 71968,
   "expLevel": 147,
   "club": "KACHOW",
   "brawlers": [
@@ -638,7 +638,7 @@
       "name": "GLOWY",
       "power": 9,
       "rank": 2,
-      "trophies": 271,
+      "trophies": 270,
       "highestTrophies": 271
     },
     {
@@ -706,20 +706,20 @@
       "highestTrophies": 244
     },
     {
+      "id": 16000091,
+      "name": "LUMI",
+      "power": 9,
+      "rank": 1,
+      "trophies": 232,
+      "highestTrophies": 232
+    },
+    {
       "id": 16000073,
       "name": "CHUCK",
       "power": 8,
       "rank": 1,
       "trophies": 230,
       "highestTrophies": 231
-    },
-    {
-      "id": 16000091,
-      "name": "LUMI",
-      "power": 9,
-      "rank": 1,
-      "trophies": 222,
-      "highestTrophies": 223
     },
     {
       "id": 16000093,
