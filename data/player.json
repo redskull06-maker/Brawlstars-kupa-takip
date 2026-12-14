@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-14T12:51:08.921Z",
+  "fetchedAt": "2026-12-14T15:02:31.151Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 71968,
-  "highestTrophies": 71968,
-  "expLevel": 147,
+  "trophies": 72092,
+  "highestTrophies": 72092,
+  "expLevel": 148,
   "club": "KACHOW",
   "brawlers": [
     {
@@ -578,20 +578,20 @@
       "highestTrophies": 335
     },
     {
+      "id": 16000044,
+      "name": "RUFFS",
+      "power": 9,
+      "rank": 2,
+      "trophies": 312,
+      "highestTrophies": 312
+    },
+    {
       "id": 16000060,
       "name": "SAM",
       "power": 7,
       "rank": 2,
       "trophies": 311,
       "highestTrophies": 311
-    },
-    {
-      "id": 16000044,
-      "name": "RUFFS",
-      "power": 9,
-      "rank": 2,
-      "trophies": 301,
-      "highestTrophies": 301
     },
     {
       "id": 16000047,
@@ -698,20 +698,20 @@
       "highestTrophies": 252
     },
     {
+      "id": 16000091,
+      "name": "LUMI",
+      "power": 9,
+      "rank": 2,
+      "trophies": 250,
+      "highestTrophies": 250
+    },
+    {
       "id": 16000048,
       "name": "GROM",
       "power": 9,
       "rank": 1,
       "trophies": 243,
       "highestTrophies": 244
-    },
-    {
-      "id": 16000091,
-      "name": "LUMI",
-      "power": 9,
-      "rank": 1,
-      "trophies": 232,
-      "highestTrophies": 232
     },
     {
       "id": 16000073,
@@ -752,6 +752,14 @@
       "rank": 1,
       "trophies": 160,
       "highestTrophies": 160
+    },
+    {
+      "id": 16000090,
+      "name": "OLLIE",
+      "power": 9,
+      "rank": 1,
+      "trophies": 95,
+      "highestTrophies": 95
     },
     {
       "id": 16000042,
@@ -812,14 +820,6 @@
     {
       "id": 16000087,
       "name": "JUJU",
-      "power": 1,
-      "rank": 1,
-      "trophies": 0,
-      "highestTrophies": 0
-    },
-    {
-      "id": 16000090,
-      "name": "OLLIE",
       "power": 1,
       "rank": 1,
       "trophies": 0,
