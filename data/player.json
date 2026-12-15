@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-15T03:47:45.523Z",
+  "fetchedAt": "2026-12-15T05:52:35.643Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 72092,
-  "highestTrophies": 72092,
+  "trophies": 72117,
+  "highestTrophies": 72117,
   "expLevel": 148,
   "club": "KACHOW",
   "brawlers": [
@@ -610,6 +610,14 @@
       "highestTrophies": 283
     },
     {
+      "id": 16000065,
+      "name": "MANDY",
+      "power": 9,
+      "rank": 2,
+      "trophies": 282,
+      "highestTrophies": 282
+    },
+    {
       "id": 16000096,
       "name": "TRUNK",
       "power": 9,
@@ -664,14 +672,6 @@
       "rank": 2,
       "trophies": 259,
       "highestTrophies": 259
-    },
-    {
-      "id": 16000065,
-      "name": "MANDY",
-      "power": 7,
-      "rank": 2,
-      "trophies": 257,
-      "highestTrophies": 257
     },
     {
       "id": 16000082,
@@ -877,6 +877,14 @@
       "id": 16000111,
       "name": "THUNDER FROGS",
       "power": 2,
+      "rank": 1,
+      "trophies": 0,
+      "highestTrophies": 0
+    },
+    {
+      "id": 16000112,
+      "name": "REY",
+      "power": 1,
       "rank": 1,
       "trophies": 0,
       "highestTrophies": 0
