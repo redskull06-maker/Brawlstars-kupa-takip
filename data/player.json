@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-15T17:36:53.315Z",
+  "fetchedAt": "2026-12-15T19:32:47.036Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 72117,
-  "highestTrophies": 72117,
+  "trophies": 72202,
+  "highestTrophies": 72202,
   "expLevel": 148,
   "club": "KACHOW",
   "brawlers": [
@@ -100,7 +100,7 @@
     {
       "id": 16000023,
       "name": "LEON",
-      "power": 9,
+      "power": 11,
       "rank": 5,
       "trophies": 1020,
       "highestTrophies": 1020
@@ -486,8 +486,8 @@
       "name": "SIRIUS",
       "power": 9,
       "rank": 4,
-      "trophies": 889,
-      "highestTrophies": 898
+      "trophies": 902,
+      "highestTrophies": 902
     },
     {
       "id": 16000006,
@@ -594,6 +594,14 @@
       "highestTrophies": 311
     },
     {
+      "id": 16000065,
+      "name": "MANDY",
+      "power": 9,
+      "rank": 2,
+      "trophies": 294,
+      "highestTrophies": 294
+    },
+    {
       "id": 16000047,
       "name": "SQUEAK",
       "power": 8,
@@ -608,14 +616,6 @@
       "rank": 2,
       "trophies": 283,
       "highestTrophies": 283
-    },
-    {
-      "id": 16000065,
-      "name": "MANDY",
-      "power": 9,
-      "rank": 2,
-      "trophies": 282,
-      "highestTrophies": 282
     },
     {
       "id": 16000096,
@@ -646,8 +646,8 @@
       "name": "GLOWY",
       "power": 9,
       "rank": 2,
-      "trophies": 270,
-      "highestTrophies": 271
+      "trophies": 275,
+      "highestTrophies": 275
     },
     {
       "id": 16000053,
@@ -738,6 +738,14 @@
       "highestTrophies": 199
     },
     {
+      "id": 16000109,
+      "name": "COSMO",
+      "power": 9,
+      "rank": 1,
+      "trophies": 180,
+      "highestTrophies": 180
+    },
+    {
       "id": 16000106,
       "name": "BOLT",
       "power": 7,
@@ -746,20 +754,12 @@
       "highestTrophies": 179
     },
     {
-      "id": 16000109,
-      "name": "COSMO",
-      "power": 9,
-      "rank": 1,
-      "trophies": 160,
-      "highestTrophies": 160
-    },
-    {
       "id": 16000090,
       "name": "OLLIE",
       "power": 9,
       "rank": 1,
-      "trophies": 95,
-      "highestTrophies": 95
+      "trophies": 130,
+      "highestTrophies": 130
     },
     {
       "id": 16000042,
