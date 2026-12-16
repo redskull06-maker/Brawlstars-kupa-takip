@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-16T17:43:01.561Z",
+  "fetchedAt": "2026-12-16T18:51:42.165Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 72202,
-  "highestTrophies": 72202,
+  "trophies": 72204,
+  "highestTrophies": 72204,
   "expLevel": 148,
   "club": "KACHOW",
   "brawlers": [
@@ -758,8 +758,8 @@
       "name": "OLLIE",
       "power": 9,
       "rank": 1,
-      "trophies": 130,
-      "highestTrophies": 130
+      "trophies": 132,
+      "highestTrophies": 132
     },
     {
       "id": 16000042,
