@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-17T09:54:16.221Z",
+  "fetchedAt": "2026-12-17T10:50:07.584Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 72226,
-  "highestTrophies": 72226,
+  "trophies": 72235,
+  "highestTrophies": 72235,
   "expLevel": 148,
   "club": "KACHOW",
   "brawlers": [
@@ -486,8 +486,8 @@
       "name": "SIRIUS",
       "power": 9,
       "rank": 4,
-      "trophies": 924,
-      "highestTrophies": 924
+      "trophies": 933,
+      "highestTrophies": 933
     },
     {
       "id": 16000006,
