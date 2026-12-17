@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-17T14:02:29.307Z",
+  "fetchedAt": "2026-12-17T14:54:16.253Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 72250,
-  "highestTrophies": 72250,
+  "trophies": 72255,
+  "highestTrophies": 72256,
   "expLevel": 148,
   "club": "KACHOW",
   "brawlers": [
@@ -718,8 +718,8 @@
       "name": "JAE-YONG",
       "power": 7,
       "rank": 1,
-      "trophies": 231,
-      "highestTrophies": 231
+      "trophies": 236,
+      "highestTrophies": 237
     },
     {
       "id": 16000073,
