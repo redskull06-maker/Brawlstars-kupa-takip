@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T12:58:23.940Z",
+  "fetchedAt": "2026-12-18T13:57:52.749Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
@@ -236,7 +236,7 @@
     {
       "id": 16000045,
       "name": "STU",
-      "power": 10,
+      "power": 11,
       "rank": 5,
       "trophies": 1008,
       "highestTrophies": 1008
@@ -244,7 +244,7 @@
     {
       "id": 16000059,
       "name": "OTIS",
-      "power": 9,
+      "power": 11,
       "rank": 5,
       "trophies": 1008,
       "highestTrophies": 1008
