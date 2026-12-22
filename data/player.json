@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-22T13:01:54.602Z",
+  "fetchedAt": "2026-12-22T14:07:43.843Z",
   "tag": "#2JL9GGC9U",
   "name": "Redskull",
   "nameColor": "0xffcb5aff",
   "icon": 28001239,
-  "trophies": 72420,
-  "highestTrophies": 72420,
+  "trophies": 72442,
+  "highestTrophies": 72442,
   "expLevel": 148,
   "club": "•GOLD|TEAM👑",
   "brawlers": [
@@ -490,20 +490,20 @@
       "highestTrophies": 1000
     },
     {
+      "id": 16000017,
+      "name": "TARA",
+      "power": 9,
+      "rank": 3,
+      "trophies": 679,
+      "highestTrophies": 679
+    },
+    {
       "id": 16000006,
       "name": "BARLEY",
       "power": 9,
       "rank": 3,
       "trophies": 676,
       "highestTrophies": 678
-    },
-    {
-      "id": 16000017,
-      "name": "TARA",
-      "power": 9,
-      "rank": 3,
-      "trophies": 657,
-      "highestTrophies": 657
     },
     {
       "id": 16000036,
